@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190641939286",
+    "project_id": "text-share-app-26111",
+    "storage_bucket": "text-share-app-26111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190641939286:android:51d0146b9b45f91b832cf7",
+        "android_client_info": {
+          "package_name": "com.example.text_share_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiw45-Erm_0FoPtkOb6F5D6QWp9PiwgAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

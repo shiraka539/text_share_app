@@ -1,0 +1,44 @@
+name: text_share_app # あなたのプロジェクト名に合わせてください
+description: A new Flutter project.
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # あなた自身の環境に合わせてください
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.27.1 # バージョンは最新のものに更新してください
+  cloud_firestore: ^4.15.9 # バージョンは最新のものに更新してください
+
+  # 状態管理
+  provider: ^6.1.2
+
+  # データ永続化
+  shared_preferences: ^2.2.3
+
+  # UI & その他
+  cupertino_icons: ^1.0.6
+  intl: ^0.19.0 # 日付フォーマット用に追加
+  flutter_dotenv: ^5.1.0 # (任意) APIキーを隠す場合
+
+  # 暗号化
+  encrypt: ^5.0.3
+
+  # 広告 (もし導入済みなら)
+  google_mobile_ads: ^5.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # フォント設定などがあればここに記述
+  # assets:
+  #   - .env
